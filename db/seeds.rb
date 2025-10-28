@@ -7,3 +7,17 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+puts "Starting seed process..."
+
+seed_files = [
+  # 'cities.rb',
+  'climate_zones.rb'
+]
+
+seed_files.each do |file|
+  seed_path = File.join(Rails.root, 'db', 'seeds', file)
+  load(seed_path)
+end
+
+puts "All seed data loaded successfully!"
