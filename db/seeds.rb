@@ -11,9 +11,10 @@
 puts "Starting seed process..."
 
 seed_files = [
-  'cities.rb',
+  # 'cities.rb',
 # 'climate_zones.rb',
 # 'weather_conditions.rb'
+  'weather_readings.rb'
 ]
 
 seed_files.each do |file|

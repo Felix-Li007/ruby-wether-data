@@ -49,6 +49,7 @@
 762,Ash,volcanic ash,50d
 771,Squall,squalls,50d
 781,Tornado,tornado,50d
+800,Clear, clear sky,01d
 801,Clouds,few clouds: 11-25%,02d
 802,Clouds,scattered clouds: 25-50%,03d
 803,Clouds,broken clouds: 51-84%,04d

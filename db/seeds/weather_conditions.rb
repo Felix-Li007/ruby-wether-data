@@ -6,6 +6,7 @@ csv_path = Rails.root.join('db', 'weather_condition.csv')
 
 if File.exist?(csv_path)
   WeatherCondition.delete_all
+  ActiveRecord::Base.connection.execute("DELETE FROM sqlite_sequence WHERE name='weather_conditions'")
   imported = 0
   skipped = 0
 

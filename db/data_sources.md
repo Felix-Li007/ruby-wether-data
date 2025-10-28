@@ -14,7 +14,7 @@ FILE: climate_zone.csv
 ### Source 3 - Weather Condition Data (CSV)
 Weather Condition is the basic data of weather conditions, obtained from OpenWeatherMap. I will load the data into my 
 database to categorize the weather condition.
-
+https://openweathermap.org/weather-conditions
 FILE: weather_condition.csv
 
 ### Source 3 - Daily weather data for the next 16 days (JSON)
