@@ -1,9 +1,9 @@
 ## Data Sources
 ### Source 1 - Cities in Canada (JSON)
-The OpenWeatherMap official website provides a full database of cities around world, which includes `country name`, 
-`city name`, `latitude` and `longitude` info. I will download the city file (JSON / GZ) and extract the cities that in Canada 
-for my project.
-https://bulk.openweathermap.org/sample/
+
+The SimpleMaps official website provides a full database of cities around world, which includes `country name`,
+`city name`, `latitude` and `longitude` info. I will download the city file (CVS) and extract into my project.
+https://simplemaps.com/data/canada-cities
 
 FILE: city.list.json
 ### Source 2 - Climate Classification Data (CSV)
