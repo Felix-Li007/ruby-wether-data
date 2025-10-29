@@ -1,6 +1,6 @@
 class WeatherReading < ApplicationRecord
   belongs_to :city
-  belongs_to :weather_condition
+  belongs_to :weather_condition, foreign_key: "condition_id"
 
   validates :recorded_at, presence: true
   validates :temp_day, :temp_min, :temp_max, numericality: true, allow_nil: true

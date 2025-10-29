@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_10_28_041316) do
+ActiveRecord::Schema[8.0].define(version: 2025_10_29_175242) do
   create_table "cities", force: :cascade do |t|
     t.string "city_name"
     t.string "country_name"
@@ -22,11 +22,11 @@ ActiveRecord::Schema[8.0].define(version: 2025_10_28_041316) do
 
   create_table "city_climates", force: :cascade do |t|
     t.integer "city_id", null: false
-    t.integer "climate_zone_id", null: false
+    t.integer "zone_id", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.index ["city_id"], name: "index_city_climates_on_city_id"
-    t.index ["climate_zone_id"], name: "index_city_climates_on_climate_zone_id"
+    t.index ["zone_id"], name: "index_city_climates_on_zone_id"
   end
 
   create_table "climate_zones", force: :cascade do |t|
@@ -48,7 +48,7 @@ ActiveRecord::Schema[8.0].define(version: 2025_10_28_041316) do
 
   create_table "weather_readings", force: :cascade do |t|
     t.integer "city_id", null: false
-    t.integer "weather_condition_id", null: false
+    t.integer "condition_id", null: false
     t.decimal "temp_day"
     t.decimal "temp_min"
     t.decimal "temp_max"
@@ -58,11 +58,11 @@ ActiveRecord::Schema[8.0].define(version: 2025_10_28_041316) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.index ["city_id"], name: "index_weather_readings_on_city_id"
-    t.index ["weather_condition_id"], name: "index_weather_readings_on_weather_condition_id"
+    t.index ["condition_id"], name: "index_weather_readings_on_condition_id"
   end
 
   add_foreign_key "city_climates", "cities"
-  add_foreign_key "city_climates", "climate_zones"
+  add_foreign_key "city_climates", "climate_zones", column: "zone_id"
   add_foreign_key "weather_readings", "cities"
-  add_foreign_key "weather_readings", "weather_conditions"
+  add_foreign_key "weather_readings", "weather_conditions", column: "condition_id"
 end
