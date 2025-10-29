@@ -11,6 +11,6 @@ class ConditionsController < ApplicationController
   def readings
     @weather_condition = WeatherCondition.find(params[:id])
     @weather_readings = @weather_condition.weather_readings.includes(:city).order(recorded_at: :desc).page(params[:page])
-    render 'readings/index'
+    render "readings/index"
   end
 end

@@ -12,8 +12,8 @@ puts "Starting seed process..."
 
 seed_files = [
   # 'cities.rb',
-# 'climate_zones.rb',
-# 'weather_conditions.rb'
+  # 'climate_zones.rb',
+  # 'weather_conditions.rb'
   'weather_readings.rb'
 ]
 

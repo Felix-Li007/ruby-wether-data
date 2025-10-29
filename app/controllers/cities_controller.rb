@@ -11,6 +11,6 @@ class CitiesController < ApplicationController
   def readings
     @city = City.find(params[:id])
     @weather_readings = @city.weather_readings.includes(:weather_condition).recent.page(params[:page])
-    render 'readings/index'
+    render "readings/index"
   end
 end

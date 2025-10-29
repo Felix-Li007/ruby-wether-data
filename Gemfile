@@ -1,11 +1,10 @@
 source "https://rubygems.org"
 
-
-gem 'httparty'
-gem 'faker'
-gem 'kaminari'
-gem 'bootstrap', '~> 5.3'
-gem 'sassc-rails'
+gem "httparty"
+gem "faker"
+gem "kaminari"
+gem "bootstrap", "~> 5.3"
+gem "sassc-rails"
 gem "sprockets-rails", "~> 3.5"
 
 
@@ -59,7 +58,7 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 
-  gem 'pry-rails'  #
+  gem "pry-rails" #
 end
 
 group :development do
