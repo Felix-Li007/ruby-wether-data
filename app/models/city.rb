@@ -6,4 +6,6 @@ class City < ApplicationRecord
   validates :city_name, presence: true, uniqueness: { case_sensitive: false }
   validates :country_name, presence: true
   validates :coord_lon, :coord_lat, presence: true, numericality: true
+
+  scope :recent, -> { order(created_at: :desc) }
 end
