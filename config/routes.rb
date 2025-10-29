@@ -1,4 +1,17 @@
 Rails.application.routes.draw do
+  root "pages#home"
+  get "search", to: "search#index"
+  resources :cities, only: [:index, :show] do
+    get "readings", on: :member
+  end
+  resources :conditions, only: [:index, :show] do
+    get "readings", on: :member
+  end
+  resources :readings, only: [:index, :show]
+
+  resources :zones, only: [:index, :show] do
+    get "cities", on: :member
+  end
   get "pages/about" => "pages#about"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
