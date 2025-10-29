@@ -1,5 +1,5 @@
 class ClimateZone < ApplicationRecord
-  has_many :city_climates
+  has_many :city_climates, foreign_key: "zone_id", dependent: :destroy
   has_many :cities, through: :city_climates
 
   validates :zone_name, presence: true
